@@ -1,66 +1,87 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="24dp">
+    android:layout_height="match_parent">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Spendo Setup Stick"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="8dp" />
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Z100 / AE100 – Minimale setup + aanmelding"
-        android:layout_marginBottom="24dp" />
-
-    <EditText
-        android:id="@+id/etSsid"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="WiFi SSID"
-        android:layout_marginBottom="8dp" />
+        android:orientation="vertical"
+        android:padding="24dp">
 
-    <EditText
-        android:id="@+id/etPassword"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="WiFi wachtwoord"
-        android:inputType="textPassword"
-        android:layout_marginBottom="8dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Spendo Setup Stick"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
 
-    <EditText
-        android:id="@+id/etServer"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Spendo server URL"
-        android:text="http://spendo-cashgenic.local"
-        android:layout_marginBottom="8dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Z100 / AE100 – vlotte minimale setup"
+            android:textSize="14sp"
+            android:layout_marginBottom="24dp" />
 
-    <EditText
-        android:id="@+id/etDeviceId"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Apparaat ID / Serienummer"
-        android:text="AE100-"
-        android:layout_marginBottom="16dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WiFi"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
 
-    <Button
-        android:id="@+id/btnSetup"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Setup uitvoeren" />
+        <EditText
+            android:id="@+id/etSsid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="SSID (netwerknaam)"
+            android:layout_marginBottom="8dp" />
 
-    <TextView
-        android:id="@+id/tvStatus"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
-        android:text="Klaar om te configureren" />
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Wachtwoord (leeg = open netwerk)"
+            android:inputType="textPassword"
+            android:layout_marginBottom="16dp" />
 
-</LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Spendo Cashgenic"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etServer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Server URL"
+            android:text="http://spendo-cashgenic.local"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etDeviceId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Apparaat ID (automatisch ingevuld)"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnSetup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Setup uitvoeren"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Vul de gegevens in en druk op Setup."
+            android:textSize="15sp" />
+
+    </LinearLayout>
+</ScrollView>
